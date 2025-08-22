@@ -1,0 +1,36 @@
+.container-pessoa {
+  padding: 20px;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container-pessoa h2 {
+  color: white;
+  background-color: blue;
+}
+
+.Lista-cartaoPessoa {
+  background-color: antiquewhite;
+  margin: 10px 0;
+  width: 300px;
+  padding: 15px 20px;
+  
+}
+
+.Lista-cartaoPessoa-Grid {
+  justify-content: space-between;
+  color: black;
+  list-style: none;
+}
+
+.Lista-cartaoPessoa-Grid p {
+  color: black;
+}
+
+.Lista-cartaoPessoa-Grid h3 {
+  color: rgb(0, 0, 0);
+}
